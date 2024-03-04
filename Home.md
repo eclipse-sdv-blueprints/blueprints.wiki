@@ -13,4 +13,5 @@ Meeting ID: 871 5784 5284
 Passcode: 280338
 ```
 ### Meeting notes
+* [February 5, 2024](https://github.com/eclipse-sdv-blueprints/blueprints/wiki/February-5th,-2014)
 * [November 7, 2023](https://github.com/eclipse-sdv-blueprints/blueprints/wiki/November-7,-2023)
