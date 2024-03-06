@@ -1,7 +1,7 @@
 Location: \[[Eclipse Zoom](https://eclipse.zoom.us/j/87157845284?pwd=D03VKRagudrVMnVZVJ0U1KnhRM4C3A.1)]
 
 
-Date:  February 5th, 2014
+Date:  February 5th, 2024
 
 
 Time: \[3PM CEST ]
